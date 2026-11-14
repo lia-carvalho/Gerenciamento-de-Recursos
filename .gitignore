@@ -1,0 +1,10 @@
+
+*.out
+*.exe
+*.o
+*.class
+*.jar
+bin/
+build/
+out/
+.vscode/
