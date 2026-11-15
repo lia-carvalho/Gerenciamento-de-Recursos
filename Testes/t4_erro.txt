@@ -1,0 +1,3 @@
+Esta linha deve ser lida normalmente.
+Esta linha contem #ERRO# e deve interromper a leitura.
+Esta terceira linha não deve ser lida ou contada.

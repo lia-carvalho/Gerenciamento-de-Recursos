@@ -1,0 +1,2 @@
+Outro arquivo de teste.
+Para poder contabilizar o teste 2 de múltiplos arquivos válidos. 
