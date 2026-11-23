@@ -37,6 +37,12 @@ void  lerArquivo(const std::string& nomeArquivo, int& totalLinhas, int& totalPal
         }
     }
     
+        if (arquivo.bad() || (arquivo.fail() && !arquivo.eof())) {
+        std::cerr << "Erro de leitura no arquivo '" << nomeArquivo << "'.\n";
+        return;
+    }
+
+    // Resultados individuais de cada arquivo
     //Resultados individuais de cada arquivo
     std::cout <<"\n Arquivo lido: " << nomeArquivo << "\n"
               <<"-Linhas: " << linhasArquivo << "\n"
